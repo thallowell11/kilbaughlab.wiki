@@ -8,8 +8,9 @@ To begin, download the following applications:
 * [WinSCP](https://winscp.net/eng/download.php) for file transfers between PC and Linux box
 * [ITK-SNAP](http://www.itksnap.org/pmwiki/pmwiki.php?n=Downloads.SNAP3) to view MRI images
 * [SPM-12](https://www.fil.ion.ucl.ac.uk/spm/software/spm12/) for image processing
-* [MatLab](https://www.mathworks.com/downloads/) to run SPM-12
+* [MATLAB](https://www.mathworks.com/downloads/) to run SPM-12
 * [MRIcroGL](https://www.nitrc.org/projects/mricrogl) for importing and converting DICOM to compressed NIFTI files
+* [WinZip](https://www.winzip.com/win/en/downwz.html) for extracting .gz files
 
 ## Connecting to Servers
 
@@ -17,7 +18,54 @@ To begin, download the following applications:
 Open VNC Viewer. Enter the connection address
 `158.130.31.19:10` 
 When prompted, enter the password 
-`UPenn2012!`.
+`**********` provided by Tiffany or other team member.
 
 You will now be able to remotely access the linux workstation in the optics lab, which is equipped with all necessary MRI processing software.
+
+### Transferring files to optics Linux box
+Open WinSCP. On the left side of the screen you will see your computer and files. The screen will prompt connection to another server. 
+
+Select File Protocol `SFTP` and enter the Host Name `158.130.31.19` with Port number `22`. 
+
+Enter the username: `choptransfer` and the password `**********` provided by Tiffany or another team member.
+
+The right side will now display the files on the linux machine and allow for direct transfers.
+
+# DTI Processing
+
+## Transfer and convert files
+Using MRIcroGL, convert DICOM formatted files directly from MRI machine into compressed NIFTI and transfer to the linux box using WinSCP.
+
+## File preparation
+Within each animal file, ensure that 6 files exist:
+* 4D diffusion image: `annum_ep2d_DTI_30.nii.gz`
+* T1 anatomical scan: `annum_t1_mpr_tra_iso.nii.gz`
+* Bvalues file: `annum_ep2d_DTI_30.bval`
+* Gradient vectors file:`annum_ep2d_DTI_30.bvec`
+* Index for slice number: `index.txt`
+* Acquired parameters: `acqparams.txt`
+
+1. Begin by renaming the .bval and .bvec files to `bvals` and `bvecs` respectively with no extension.
+2. Open the terminal find the animal number directory using `cd`.
+3. Run fslmaths with –Tmean option on 4D diffusion image to generate averaged B0 image or nodif.
+
+`fslmaths annum_ep2dDTI_30.nii -Tmean nodif.nii`
+
+4. Extract `nodif.nii.gz` to generate `nodif.nii` in animal folder.
+
+## Processing files
+
+1. Open MATLAB and change the path to the desired animal folder to reduce navigation during processing.
+2. Call `spm` from command line. Use `addpath('/home/choptransfer/Documents/MATLAB/spm12')` if prompted.
+3. Open fMRI on the SPM-12 Menu.
+4. Click `Display` to open the viewing portal. This will be used to reorient and overlay images throughout this process. Display will prompt you to select a file.
+5. Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`
+
+### Reorienting Images
+
+Using the Pig Brain Atlas as a model, this process will reshape and reorient the acquired image to allow for the distinction of specific structures. The Pig Brain Atlas may be found here: `/home/choptransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/`. This folder also contains relevant ROIs for identifying structures later on.
+
+Note: Before reorienting images, familiarize yourself with the Piglet Brain Atlas origin. We will be attempting to mimic this origin. Identify the small pocket of CSF posterior to the thalamus and the placement of the origin slightly anterior to the brain stem in the sagittal image below.
+
+
 
