@@ -74,7 +74,13 @@ Note: Before reorienting images, familiarize yourself with the Piglet Brain Atla
 3. Once the image is centered, locate an origin that matches the one in the Atlas above. Identify the small pocket of CSF and ensure that the vertical line in the sagittal plane is slightly anterior to the brain stem. Numbers will populate the `mm` panel.
 4. After identifying the origin, enter the inverse of the numbers in the `mm` panel into the `right`, `forward`, and `up` boxes. (e.g. `mm: -1.3 -8.7 32.1` --> `right`: 1.3, `forward`: 8.7, `up`: -32.1). Reorient and return to the origin to confirm placement.
 
-Repeat this process by clicking `Display` and opening `nodiff.nii`.
+Repeat this process on the nodif image by clicking `Display` and opening `nodiff.nii`.
+
+### Coregistering with Reference Image
+
+This process aligns the newly oriented nodif and T1 images with the Piglet Atlas.
+
+1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
 
 
 
