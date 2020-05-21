@@ -105,7 +105,7 @@ This module identifies gray and white matter in the acquired images using Atlas 
     from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` 
      1. `smooth_1mm_gray.nii` 
      2. `smooth_1mm_white.nii`
-     3. from the animal folder: `rannum_t1_mpr_tra_iso.nii`
+     3. from the animal folder: `rannum_t1_mpr_tra_iso.nii`(Note: this is rT1 - the T1 image registered in the atlas space)
 3. Leave the `Output Filename` as output.
 4. Select the animal folder as the `Output Directory`.
 5. In `Expression`, copy and paste the expression `(i3.*(i1 +i2)) > 0.2` . This formula identifies skin and skull in the image and strips them from the analysis image.
