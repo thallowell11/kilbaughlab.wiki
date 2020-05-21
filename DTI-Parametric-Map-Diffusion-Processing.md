@@ -144,3 +144,11 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
      1. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: annum_dti_FA.nii`
      2. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: annum_dti_MD.nii`
      3. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: nodif.nii`
+
+
+### Apply ROI Mask and Export DTI Parameters
+
+1. In ITK-SNAP, drag in `fannum_dti_FA.nii` and `fannum_dti_MD.nii` as Main Images.
+2. Locate the `ROI_combined.nii` file in `/home/choptransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/`. Drag into ITK-SNAP and `Load as Segmentation`.
+3. A colored struture map will now overlay the FA and MD images. ROI labels can be found in the ROI_Labels.xlsx.
+4. To export DTI parameters, click `Segmentation` then `Volume and Statistics`. This table can be copied and pasted into the data export template. 
