@@ -124,6 +124,8 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
      1. Select the brush in the top left corner. Adjust the shape to a circle and the size to 4. Use this tool as you scroll through the slices to add or remove sections of the image that may include injury, brain tissue, skull, etc.
      2. Once confident with masking, save the image with `Ctrl+S` or click `Segmentation` and save `routput.nii`.
  
+![nodifroutput](https://user-images.githubusercontent.com/29443630/82578708-c1dbf080-9b5a-11ea-91f0-f809e0787fc9.png)
+
 ### Generate DTI Parameters
 
 1. In the terminal, run an eddy correction on the newly masked T1 image
