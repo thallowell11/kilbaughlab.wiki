@@ -76,7 +76,7 @@ Note: Before reorienting images, familiarize yourself with the Piglet Brain Atla
 **Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`**
 
 
-1. Start by rotating the sagittal image (top right) by 90 degrees by entering `1.5708` into `pitch`. Click `Reorient` and `Done` to save. If desired, save the matrix for future reference (this is not required.)
+1. If needed, rotate the sagittal image (top right) by entering a value in radians into `pitch`. (Note: 1.5708 rad is 90 degrees). Click `Reorient` and `Done` to save. If desired, save the matrix for future reference (this is not required.)
 2. Ensure that the image is centered within the frame. If not, use the `pitch`, `roll`, and `yaw` values to make small adjustments. Reorient each time a change is made. Note: pitch = nod head up and down; roll = rotate head side to side; yaw = shake head left to right.
 3. Once the image is centered, locate an origin that matches the one in the Atlas above. Identify the small pocket of CSF and ensure that the vertical line in the sagittal plane is slightly anterior to the brain stem. Numbers will populate the `mm` panel.
 4. After identifying the origin, enter the inverse of the numbers in the `mm` panel into the `right`, `forward`, and `up` boxes. (e.g. `mm: -1.3 -8.7 32.1` --> `right`: 1.3, `forward`: 8.7, `up`: -32.1). Reorient and return to the origin to confirm placement.
