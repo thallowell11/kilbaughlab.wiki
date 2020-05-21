@@ -124,5 +124,11 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
      1. Select the brush in the top left corner. Adjust the shape to a circle and the size to 4. Use this tool as you scroll through the slices to add or remove sections of the image that may include injury, brain tissue, skull, etc.
      2. Once confident with masking, save the image with `Ctrl+S` or click `Segmentation` and save `routput.nii`.
  
+### Generate DTI Parameters
+
+1. In the terminal, run an eddy correction on the newly masked T1 image
+     `eddy --imain=annum_ep2d_DTI_30.nii.gz --mask=routput --index=index.txt --acqp=acqparams.txt --bvals=bvals --bvecs=bvecs ==out=ecc_dti`
+2. Now run dtifit
+     `dtifit -k ecc_dti -o annum_dti -m routput -r bvecs -b bvals`
 
 
