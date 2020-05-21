@@ -53,7 +53,7 @@ Within each animal file, ensure that 6 files exist:
 
 `fslmaths annum_ep2dDTI_30.nii -Tmean nodif.nii`
 
-4. Extract `nodif.nii.gz` to generate `nodif.nii` in animal folder.
+4. Extract `nodif.nii.gz` to generate `nodif.nii` in cohort folder.
 
 ## Processing files
 
