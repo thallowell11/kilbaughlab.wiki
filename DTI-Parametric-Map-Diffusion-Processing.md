@@ -108,8 +108,21 @@ This module identifies gray and white matter in the acquired images using Atlas 
 
 ### Generating Masked Image
 
-1. In ITK-SNAP, drop the rT1 image `rannum_t1_mpr_tra_iso.nii` as the `Main Image`. Auto-correct the image contrast by right clicking the file name on the left hand side. 
-2. From the animal folder, drop `output.nii`and `Load as Segmentation`. This will overlay a red mask on the brain tissue, excluding skin and skull. Double check the image to ensure proper mask placement.
-3. 
+Using the high def T1 mask, we will overlay onto the pixelated nodif image as a reference for future FSL calculations.
+
+1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
+2. In `Reference Image` select the nodif image `nodif.nii`
+3. In `Source Image` select the output image `output.nii`
+4. In `Interpolation` select `Trilinear`.
+5. Click the green play button to run module and generate `routput.nii`
+
+![routput](https://user-images.githubusercontent.com/29443630/82564493-db733d00-9b46-11ea-9a3f-47adaa6d33dc.png)
+
+
+6. In ITK-SNAP, drop the nodif image `nodif.nii` as the `Main Image`. Auto-adjust the image contrast by right clicking the file name on the left hand side and selecting `Auto Adjust Contrast`.
+7. From the animal folder, drop `routput.nii`and `Load as Segmentation`. This will overlay a red mask on the brain tissue, excluding skin and skull. Scroll through the image to ensure proper mask placement. If mask placement includes non-brain tissue or does not include some aspects of the brain, follow the steps below
+     1. Select the brush in the top left corner. Adjust the shape to a circle and the size to 4. Use this tool as you scroll through the slices to add or remove sections of the image that may include injury, brain tissue, skull, etc.
+     2. Once confident with masking, save the image with `Ctrl+S` or click `Segmentation` and save `routput.nii`.
+ 
 
 
