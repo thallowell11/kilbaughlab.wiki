@@ -140,4 +140,7 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
 
 1. In SPM-12, open the newly extracted `annum_dti_FA.nii` in `Display` and follow the same [procedure for reorienting the origin](https://github.com/thallowell11/kilbaughlab/wiki/DTI-Parametric-Map-Diffusion-Processing#reorienting-images) as before.
 2. Repeat reorientation with `annum_dti_MD.nii`.
-3. Using 
+3. Using `Coregister: Estimate & Reslice`, coregister each of the images individually with the Atlas. Once the images are selected, run each one separately with the `Filename prefix` as `f`. Combinations listed below.
+     1. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: annum_dti_FA.nii`
+     2. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: annum_dti_MD.nii`
+     3. `Reference Image: Piglet_Averaged_Brain.nii`, `Source Image: nodif.nii`
