@@ -115,7 +115,7 @@ This module identifies gray and white matter in the acquired images using Atlas 
 
 ### Generating Masked Image
 
-Using the high def T1 mask, we will overlay onto the pixelated nodif image as a reference for future FSL calculations.
+We will coregister the T1 mask `output.nii` onto the pixelated nodif image as a reference to generate a deskulled mask in the diffusion space.
 
 1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
 2. In `Reference Image` select the nodif image `nodif.nii`
