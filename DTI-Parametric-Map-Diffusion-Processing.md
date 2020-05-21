@@ -36,6 +36,8 @@ The right side will now display the files on the linux machine and allow for dir
 ## Transfer and convert files
 Using MRIcroGL, convert DICOM formatted files directly from MRI machine into compressed NIFTI and transfer to the linux box using WinSCP.
 
+**ADD IN STEPS NDELSO**
+
 ## File preparation
 Within each animal file, ensure that 6 files exist:
 * 4D diffusion image: `annum_ep2d_DTI_30.nii.gz`
