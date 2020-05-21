@@ -78,17 +78,27 @@ Repeat this process on the nodif image by clicking `Display` and opening `nodiff
 
 ### Coregistering with Reference Image
 
-This process aligns the newly oriented nodif and T1 images with the Piglet Atlas.
+This module aligns the newly oriented nodif and T1 images with the Piglet Atlas.
 
 1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
 2. In `Reference Image`, select the Piglet Atlas `Piglet_Averaged_Brain.nii`
 3. In `Source Image`, select the T1 image `annum_t1_mpr_tra_iso.nii`
 4. In `Other Images`, select the nodif image `nodif.nii`
-5. The other settings should mirror the image below. Once complete, click the green arrow in the top left corner to run the editor. This will output new files with an `r` prefix.
+5. The other settings should mirror the image below. Once complete, click the green arrow in the top left corner to run the module. This will output new files with an `r` prefix.
 
 ![coregister](https://user-images.githubusercontent.com/29443630/82557921-9d701c00-9b3a-11ea-8a5d-3526267f6058.png)
 
+### Image Calculation
 
+This module identifies gray and white matter in the acquired images using Atlas files as reference.
+
+1. In the SPM menu, click `ImCalc` to open the editor.
+2. In `Input Images`, select these 3 files **in order**: from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` open `smooth_1mm_gray.nii` then `smooth_1mm_white.nii`, and finally, the rT1 image from the animal folder `rannum_t1_mpr_tra_iso.nii`.
+3. Leave the `Output Filename` as output.
+4. Select the animal folder as the `Output Directory`.
+5. In `Expression`, copy and paste the expression `(i3.*(i1 +i2)) > 0.2` . This formula identifies skin and skull in the image and strips them from the analysis image.
+
+![imcalc](https://user-images.githubusercontent.com/29443630/82560337-3d2fa900-9b3f-11ea-908c-143c62df0622.png)
 
 
 
