@@ -93,7 +93,13 @@ This module aligns the newly oriented nodif and T1 images with the Piglet Atlas.
 This module identifies gray and white matter in the acquired images using Atlas files as reference.
 
 1. In the SPM menu, click `ImCalc` to open the editor.
-2. In `Input Images`, select these 3 files **in order**: from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` open `smooth_1mm_gray.nii` then `smooth_1mm_white.nii`, and finally, the rT1 image from the animal folder `rannum_t1_mpr_tra_iso.nii`.
+2. In `Input Images`, select these 3 files **in order**: 
+
+     from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` 
+     1. `smooth_1mm_gray.nii` 
+     2. `smooth_1mm_white.nii`
+     from the animal folder 
+     3. `rannum_t1_mpr_tra_iso.nii`
 3. Leave the `Output Filename` as output.
 4. Select the animal folder as the `Output Directory`.
 5. In `Expression`, copy and paste the expression `(i3.*(i1 +i2)) > 0.2` . This formula identifies skin and skull in the image and strips them from the analysis image.
