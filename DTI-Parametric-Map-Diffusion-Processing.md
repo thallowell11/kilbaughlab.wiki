@@ -95,10 +95,10 @@ This module identifies gray and white matter in the acquired images using Atlas 
 1. In the SPM menu, click `ImCalc` to open the editor.
 2. In `Input Images`, select these 3 files **in order**: 
 
-     from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` 
+    from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` 
      1. `smooth_1mm_gray.nii` 
      2. `smooth_1mm_white.nii`
-     from the animal folder 
+    from the animal folder 
      3. `rannum_t1_mpr_tra_iso.nii`
 3. Leave the `Output Filename` as output.
 4. Select the animal folder as the `Output Directory`.
