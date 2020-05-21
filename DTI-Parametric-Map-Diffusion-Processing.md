@@ -127,8 +127,12 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
 ### Generate DTI Parameters
 
 1. In the terminal, run an eddy correction on the newly masked T1 image
-     `eddy --imain=annum_ep2d_DTI_30.nii.gz --mask=routput --index=index.txt --acqp=acqparams.txt --bvals=bvals --bvecs=bvecs ==out=ecc_dti`
+
+`eddy --imain=annum_ep2d_DTI_30.nii.gz --mask=routput --index=index.txt --acqp=acqparams.txt --bvals=bvals --bvecs=bvecs ==out=ecc_dti`
+
 2. Now run dtifit
-     `dtifit -k ecc_dti -o annum_dti -m routput -r bvecs -b bvals`
+
+`dtifit -k ecc_dti -o annum_dti -m routput -r bvecs -b bvals`
+
 
 
