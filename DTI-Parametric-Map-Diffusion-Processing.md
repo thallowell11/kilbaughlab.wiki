@@ -138,4 +138,4 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
 
 ### Reorient DTI Images
 
-1. In ITK-SNAP, open the newly extracted `annum_dti_FA.nii` and follow the same procedure for reorienting the origin as before 
+1. In ITK-SNAP, open the newly extracted `annum_dti_FA.nii` and follow the same [procedure for reorienting the origin](https://github.com/thallowell11/kilbaughlab/wiki/DTI-Parametric-Map-Diffusion-Processing#reorienting-images) as before
