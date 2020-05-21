@@ -61,7 +61,9 @@ Within each animal file, ensure that 6 files exist:
 2. Call `spm` from command line. Use `addpath('/home/choptransfer/Documents/MATLAB/spm12')` if prompted.
 3. Open fMRI on the SPM-12 Menu.
 4. Click `Display` to open the viewing portal. This will be used to reorient and overlay images throughout this process. Display will prompt you to select a file.
-6. Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`
+
+**OPEN UP ATLAS AND RESET ATLAS ORIGIN SEE PHOTO BELOW** 
+
 
 ### Reorienting Images
 
@@ -70,6 +72,9 @@ Using the Pig Brain Atlas as a model, this process will reshape and reorient the
 Note: Before reorienting images, familiarize yourself with the Piglet Brain Atlas origin. We will be attempting to mimic this origin. Identify the small pocket of CSF posterior to the thalamus and the placement of the origin slightly anterior to the brain stem in the sagittal image below.
 
 ![origin](https://user-images.githubusercontent.com/29443630/82491564-c8169200-9ab2-11ea-8ebd-2ae5e53a3d5b.png)
+
+**Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`**
+
 
 1. Start by rotating the sagittal image (top right) by 90 degrees by entering `1.5708` into `pitch`. Click `Reorient` and `Done` to save. If desired, save the matrix for future reference (this is not required.)
 2. Ensure that the image is centered within the frame. If not, use the `pitch`, `roll`, and `yaw` values to make small adjustments. Reorient each time a change is made. Note: pitch = nod head up and down; roll = rotate head side to side; yaw = shake head left to right.
