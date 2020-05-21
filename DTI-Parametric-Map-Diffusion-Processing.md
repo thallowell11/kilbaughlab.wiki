@@ -136,6 +136,8 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
 
 3. Extract `annum_dti_FA.nii.gz` and `annum_dti_MD.nii.gz` into the folder.
 
-### Reorient DTI Images
+### Reorient and Coregister DTI Images
 
-1. In ITK-SNAP, open the newly extracted `annum_dti_FA.nii` and follow the same [procedure for reorienting the origin](https://github.com/thallowell11/kilbaughlab/wiki/DTI-Parametric-Map-Diffusion-Processing#reorienting-images) as before
+1. In SPM-12, open the newly extracted `annum_dti_FA.nii` in `Display` and follow the same [procedure for reorienting the origin](https://github.com/thallowell11/kilbaughlab/wiki/DTI-Parametric-Map-Diffusion-Processing#reorienting-images) as before.
+2. Repeat reorientation with `annum_dti_MD.nii`.
+3. Using 
