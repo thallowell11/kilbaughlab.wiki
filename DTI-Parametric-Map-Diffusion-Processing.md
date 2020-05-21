@@ -130,9 +130,12 @@ Using the high def T1 mask, we will overlay onto the pixelated nodif image as a 
 
 `eddy --imain=annum_ep2d_DTI_30.nii.gz --mask=routput --index=index.txt --acqp=acqparams.txt --bvals=bvals --bvecs=bvecs ==out=ecc_dti`
 
-2. Now run dtifit
+2. Now run dtifit. This will output all of the DTI metrics in zipped folders.
 
 `dtifit -k ecc_dti -o annum_dti -m routput -r bvecs -b bvals`
 
+3. Extract `annum_dti_FA.nii.gz` and `annum_dti_MD.nii.gz` into the folder.
 
+### Reorient DTI Images
 
+1. In ITK-SNAP, open the newly extracted `annum_dti_FA.nii` and follow the same procedure for reorienting the origin as before 
