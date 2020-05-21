@@ -53,15 +53,15 @@ Within each animal file, ensure that 6 files exist:
 
 `fslmaths annum_ep2dDTI_30.nii -Tmean nodif.nii`
 
-4. Extract `nodif.nii.gz` to generate `nodif.nii` in cohort folder.
+4. Extract `nodif.nii.gz` to generate `nodif.nii` in animal folder.
 
 ## Processing files
 
-1. Open MATLAB and change the path to the desired animal folder to reduce navigation during processing.
+1. Open MATLAB and change the path to the desired cohort folder to reduce navigation during processing.
 2. Call `spm` from command line. Use `addpath('/home/choptransfer/Documents/MATLAB/spm12')` if prompted.
 3. Open fMRI on the SPM-12 Menu.
 4. Click `Display` to open the viewing portal. This will be used to reorient and overlay images throughout this process. Display will prompt you to select a file.
-5. Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`
+6. Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`
 
 ### Reorienting Images
 
