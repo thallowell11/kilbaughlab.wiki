@@ -98,14 +98,18 @@ This module identifies gray and white matter in the acquired images using Atlas 
     from `/home/chpotransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/Tissue_Probability_Maps/` 
      1. `smooth_1mm_gray.nii` 
      2. `smooth_1mm_white.nii`
-    from the animal folder 
-     3. `rannum_t1_mpr_tra_iso.nii`
+     3. from the animal folder: `rannum_t1_mpr_tra_iso.nii`
 3. Leave the `Output Filename` as output.
 4. Select the animal folder as the `Output Directory`.
 5. In `Expression`, copy and paste the expression `(i3.*(i1 +i2)) > 0.2` . This formula identifies skin and skull in the image and strips them from the analysis image.
+6. Run the module by clicking the green arrow in the top left corner to generate the output file.
 
 ![imcalc](https://user-images.githubusercontent.com/29443630/82560337-3d2fa900-9b3f-11ea-908c-143c62df0622.png)
 
+### Generating Masked Image
 
+1. In ITK-SNAP, drop the rT1 image `rannum_t1_mpr_tra_iso.nii` as the `Main Image`. Auto-correct the image contrast by right clicking the file name on the left hand side. 
+2. From the animal folder, drop `output.nii`and `Load as Segmentation`. This will overlay a red mask on the brain tissue, excluding skin and skull. Double check the image to ensure proper mask placement.
+3. 
 
 
