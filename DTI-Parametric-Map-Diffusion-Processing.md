@@ -48,10 +48,11 @@ Within each animal file, ensure that 6 files exist:
 * Acquired parameters: `acqparams.txt`
 
 1. Begin by renaming the .bval and .bvec files to `bvals` and `bvecs` respectively with no extension.
-2. Open the terminal find the animal number directory using `cd`.
-3. Run fslmaths with –Tmean option on 4D diffusion image to generate averaged B0 image or nodif.
+2. Extract both .gz files into the animal folder.
+3. Open the terminal find the animal number directory using `cd`.
+4. Run fslmaths with –Tmean option on 4D diffusion image to generate averaged B0 image or nodif.
 
-`fslmaths annum_ep2dDTI_30.nii -Tmean nodif.nii`
+`fslmaths annum_ep2d_DTI_30.nii -Tmean nodif.nii`
 
 4. Extract `nodif.nii.gz` to generate `nodif.nii` in animal folder.
 
