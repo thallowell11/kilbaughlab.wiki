@@ -63,26 +63,23 @@ Within each animal file, ensure that 6 files exist:
 3. Open fMRI on the SPM-12 Menu.
 4. Click `Display` to open the viewing portal. This will be used to reorient and overlay images throughout this process. Display will prompt you to select a file.
 
-**OPEN UP ATLAS AND RESET ATLAS ORIGIN SEE PHOTO BELOW** 
-
-
 ### Reorienting Images
 
-Using the Pig Brain Atlas as a model, this process will reshape and reorient the acquired image to allow for the distinction of specific structures. The Pig Brain Atlas may be found here: `/home/choptransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/`. This folder also contains relevant ROIs for identifying structures later on.
+1. Begin by reorienting the origin for the Pig Brain Atlas. This should ideally be set at the desired origin already, but open to double check origin placement. If needed, reset to the correct origin using the procedure below.
 
-Note: Before reorienting images, familiarize yourself with the Piglet Brain Atlas origin. We will be attempting to mimic this origin. Identify the small pocket of CSF posterior to the thalamus and the placement of the origin slightly anterior to the brain stem in the sagittal image below.
+The Pig Brain Atlas may be found here: `/home/choptransfer/Documents/Analysis/Piglet_MRI_Atlas_V1.2/`. This folder also contains relevant ROIs for identifying structures later on.
 
-![origin](https://user-images.githubusercontent.com/29443630/82491564-c8169200-9ab2-11ea-8ebd-2ae5e53a3d5b.png)
-
-**Begin the reorienting process by opening the T1 file `annum_t1_mpr_tra_iso.nii`**
-
-
-1. If needed, rotate the sagittal image (top right) by entering a value in radians into `pitch`. (Note: 1.5708 rad is 90 degrees). Click `Reorient` and `Done` to save. If desired, save the matrix for future reference (this is not required.)
-2. Ensure that the image is centered within the frame. If not, use the `pitch`, `roll`, and `yaw` values to make small adjustments. Reorient each time a change is made. Note: pitch = nod head up and down; roll = rotate head side to side; yaw = shake head left to right.
-3. Once the image is centered, locate an origin that matches the one in the Atlas above. Identify the small pocket of CSF and ensure that the vertical line in the sagittal plane is slightly anterior to the brain stem. Numbers will populate the `mm` panel.
-4. After identifying the origin, enter the inverse of the numbers in the `mm` panel into the `right`, `forward`, and `up` boxes. (e.g. `mm: -1.3 -8.7 32.1` --> `right`: 1.3, `forward`: 8.7, `up`: -32.1). Reorient and return to the origin to confirm placement.
+2. Identify the small pocket of CSF posterior to the thalamus and the placement of the origin slightly anterior to the brain stem in the sagittal image below. We will use this model for reorienting all our images in this proccess
+3. Now that the Atlas is reoriented, begin the reorienting process of acquired images by opening the T1 file `annum_t1_mpr_tra_iso.nii`. 
+4. If needed, rotate the sagittal image (top right) by entering a value in radians into `pitch`. (Note: 1.5708 rad is 90 degrees). Click `Reorient` and `Done` to save. If desired, save the matrix for future reference (this is not required.)
+5. Ensure that the image is centered within the frame. If not, use the `pitch`, `roll`, and `yaw` values to make small adjustments. Reorient each time a change is made. Note: pitch = nod head up and down; roll = rotate head side to side; yaw = shake head left to right.
+6. Once the image is centered, locate an origin that matches the one in the Atlas above. Identify the small pocket of CSF and ensure that the vertical line in the sagittal plane is slightly anterior to the brain stem. Numbers will populate the `mm` panel.
+7. After identifying the origin, enter the inverse of the numbers in the `mm` panel into the `right`, `forward`, and `up` boxes. (e.g. `mm: -1.3 -8.7 32.1` --> `right`: 1.3, `forward`: 8.7, `up`: -32.1). Reorient and return to the origin to confirm placement.
 
 Repeat this process on the nodif image by clicking `Display` and opening `nodif.nii`.
+
+![reorienting](https://user-images.githubusercontent.com/29443630/83045648-d9602100-a013-11ea-8188-ebdac87c1d54.png)
+
 
 ### Coregistering with Reference Image
 
