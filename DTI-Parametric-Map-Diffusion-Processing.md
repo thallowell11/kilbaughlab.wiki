@@ -118,7 +118,7 @@ We will coregister the T1 mask `output.nii` onto the pixelated nodif image as a 
 1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
 2. In `Reference Image` select the nodif image `nodif.nii`
 3. In `Source Image` select the output image `output.nii`
-4. In `Interpolation` select `Trilinear`.
+4. In `Interpolation` select `Trilinear`. This will reduce the resolution of the mask within normal limits.
 5. Click the green play button to run module and generate `routput.nii`
 
 ![routput](https://user-images.githubusercontent.com/29443630/82564493-db733d00-9b46-11ea-9a3f-47adaa6d33dc.png)
