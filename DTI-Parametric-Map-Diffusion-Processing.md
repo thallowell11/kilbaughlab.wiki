@@ -88,8 +88,10 @@ This module aligns the newly oriented nodif and T1 images with the Piglet Atlas.
 1. In the SPM menu, click the `Coregister` menu and select `Coregister: Estimate & Reslice`.  
 2. In `Reference Image`, select the Piglet Atlas `Piglet_Averaged_Brain.nii`
 3. In `Source Image`, select the T1 image `annum_t1_mpr_tra_iso.nii`
-4. In `Other Images`, select the nodif image `nodif.nii`
-5. The other settings should mirror the image below. Once complete, click the green arrow in the top left corner to run the module. This will output new files with an `r` prefix.
+4. The other settings should mirror the image below. Once complete, click the green arrow in the top left corner to run the module. This will output a new T1 file with an `r` prefix.
+5. Repeat this process with the `nodif.nii` image, again using the Piglet Atlas as the `Reference Image`.
+
+**Note: this process should be completed in two separate coregistering runs to maximize the masking accuracy.**
 
 ![coregister](https://user-images.githubusercontent.com/29443630/82557921-9d701c00-9b3a-11ea-8a5d-3526267f6058.png)
 
