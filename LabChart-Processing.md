@@ -107,3 +107,25 @@ Begin by selecting the start of CPR. This is easily seen on the arterial wavefor
 Similar to exporting the baseline, save the cpr `.txt.` as `date_annum_cpr.txt` in the correct animal folder. The export parameters will also remain the same.
 
 ### Exporting Post-ROSC Data
+
+Begin by selecting the start of ROSC using the arterial waveform. Identify the end of ROSC by when femoral lines are removed (and pressures are no longer being recorded.
+
+![Picture6](https://user-images.githubusercontent.com/29443630/91608549-c545fb80-e943-11ea-964f-3b206e5d657c.png)
+
+**Export Data to Text File**
+
+Similar to exporting the baseline, save the postrosc `.txt.` as `date_annum_postrosc.txt` in the correct animal folder. The export parameters will remain mostly the same, but downsample rate may change depending on the cohort!
+
+** Sampling Rates**
+
+Cohort | Start Date | End Date | Sampling Frequency | Downsample By
+-- | -- | -- | -- | --
+Morgan PiCASO F/R01 | Nov 2019 |   | 100 Hz | 10
+Slovis ECPR | July   2018 | Mar 2020 | 5 Hz | 200
+Kilbaugh CMX | Oct 2019 | Nov 2019 | 5 Hz | 200
+Heye DMF | Jan 2019 | Oct 2019 | 5 Hz | 200
+Hwang   Microbubbles | Mar   2019 | Sep   2019 | 5 Hz | 200
+Morgan   LPS 10 kg | Apr   2018 | Sep 2018 | 100 Hz | 10
+Marquez 21 vs 100 | Nov   2017 | Mar 2018 | 100 Hz | 10
+
+
