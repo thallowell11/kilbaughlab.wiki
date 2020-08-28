@@ -62,7 +62,17 @@ To update a REDCap Data Export File (e.g. `KilbaughPigREDcap_DATA_2020-08-26_132
 
 ## LabChart Processing
 
-The first step in analyzing hemodynamics data is to export the LabChart data from specific regions of data as a text file. Begin by selecting the `_exp` file from the animal folder and opening in LabChart.
+Each procedure is divided up into distinct sections. Every procedure has a baseline during which 5 minutes of uninterrupted data is collected. This will also coincide with the baseline optics measurement. The baseline is always the first 5 minutes of the `_exp` file. After that, it will depend on the procedure which other sections are exported. For a cardiac arrest procedure, there will end up being a baseline, asphyxia, cpr, and postrosc txt file for each animal.
 
-![image](https://user-images.githubusercontent.com/29443630/91605251-27036700-e93e-11ea-958c-df8217a12e01.png)
+The first step in analyzing hemodynamics data is to export the LabChart data from specific sections of data as a text file. Begin by selecting the `_exp` file from the animal folder and opening in LabChart.
+
+![Picture1](https://user-images.githubusercontent.com/29443630/91605318-426e7200-e93e-11ea-9a4b-67c6118e7b84.png)
+
+Set time mode to show time from start of the block.
+
+![Picture2](https://user-images.githubusercontent.com/29443630/91605509-8eb9b200-e93e-11ea-8ed0-db5ce5bb25d2.png)
+
+Adjust the view to `500:1` on the bottom right corner of the screen to view the full 5 minutes of baseline data. Click and grab a section of data to select it. For the baseline period, start around the 5 minute mark (it is better to be over 5 minutes than under) and drag back to the start of the file. Alternatively, you can click either the start or end point and use `Shift+Click` to select a region of data.
+
+![image](https://user-images.githubusercontent.com/29443630/91606087-76966280-e93f-11ea-943a-6d636973b196.png)
 
