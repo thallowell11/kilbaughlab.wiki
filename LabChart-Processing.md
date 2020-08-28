@@ -13,7 +13,7 @@ This page details the processing of LabChart files to analyze hemodynamics and o
 
 ### Mapping the Berg Drive
 
-If not already mapped to your CHOP computer, open `File Explorer` and right click `This PC`. Select `Map network drive` and a dialog box will appear requesting a Folder. Enter the folder below:
+If not already mapped to your CHOP computer, open `File Explorer` and right click `This PC`. Select `Map network drive` and a dialog box will appear requesting a drive and Folder. Map the Berg drive to `:Z` and enter the folder below:
 
 `\\ressmb01.research.chop.edu`
 
@@ -60,7 +60,7 @@ Before processing the actual animal file, it is crucial that the REDCap export f
 
 To update a REDCap Data Export File (e.g. `KilbaughPigREDcap_DATA_2020-08-26_1323.csv`) see [REDCAP Data Export](https://github.com/thallowell11/kilbaughlab/wiki/REDCap-Data-Entry#redcap-data-export).
 
-## LabChart Processing
+## LabChart Export
 
 Each procedure is divided up into distinct sections. Every procedure has a baseline during which 5 minutes of uninterrupted data is collected. This will also coincide with the baseline optics measurement. The baseline is always the first 5 minutes of the `_exp` file. After that, it will depend on the procedure which other sections are exported. For a cardiac arrest procedure, there will end up being a baseline, asphyxia, cpr, and postrosc txt file for each animal.
 
@@ -128,4 +128,16 @@ Hwang   Microbubbles | Mar   2019 | Sep   2019 | 5 Hz | 200
 Morgan   LPS 10 kg | Apr   2018 | Sep 2018 | 100 Hz | 10
 Marquez 21 vs 100 | Nov   2017 | Mar 2018 | 100 Hz | 10
 
+After the Export, the animal folder should now contain:
+* 200825_2038_exp.adicht
+* 200825_2038_pre.adicht
+* 200825_2038_scan.pdf
+* 200825_2038_baseline.txt
+* 200825_2038_asphyxia.txt
+* 200825_2038_cpr.txt
+* 200825_2038_postrosc.txt
+
+## MATLAB Processing
+
+Begin by opening MATLAB and change your folder to `> :Z > Large Animal Experiments and Data > _Processing Files`. Open `Data Processing.m`
 
