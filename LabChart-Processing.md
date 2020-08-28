@@ -70,7 +70,40 @@ Set the time mode to show time from start of the block.
 
 ![Picture2](https://user-images.githubusercontent.com/29443630/91605509-8eb9b200-e93e-11ea-8ed0-db5ce5bb25d2.png)
 
+### Exporting the Baseline data
+
 Adjust the view to `200:1` on the bottom right corner of the screen to view the full 5 minutes of baseline data. Click and grab a section of data to select it. For the baseline period, start around the 5 minute mark (it is better to be over 5 minutes than under) and drag back to the start of the file. Alternatively, you can click either the start or end point and use `Shift+Click` to select a region of data.
 
 ![image](https://user-images.githubusercontent.com/29443630/91606087-76966280-e93f-11ea-943a-6d636973b196.png)
 
+**Export Data to Text File**
+
+Export the data using `File > Export`. This will prompt you to save the file. Save as `date_annum_baseline`. Ensure that the file is being saved in the correct animal folder.
+
+LabChart will then open a dialog box to adjust the export parameters. It will default to exporting the `Whole file` and only a specific number of channels. These must all be changed to ensure proper export. The downsample rate will change depending on the cohort, section, etc of what we are exporting. See __________ for downsampling rates.
+
+![Picture3](https://user-images.githubusercontent.com/29443630/91606755-a98d2600-e940-11ea-829f-5f46698b3cb5.png)
+
+### Exporting Asphyxia Data
+
+This example uses a cardiac arrest animal, but the subsequent sections may vary depending on cohort.
+
+To make it easier to view the whole asphyxial period, set the view to 500:1. The asphyxia period begins at the clamping of the endotracheal tube. This is easiest to observe on the ETCO2 waveform. Select the start of the asphyxia when the capnograph waveform shows a clamp. Asphyxia ends when ventricular fibrillation is induced. This can be seen best in the EKG waveform (loss of normal heart rhythm spikes.)
+
+![Picture4](https://user-images.githubusercontent.com/29443630/91607281-a2b2e300-e941-11ea-8c50-6641995b9ffb.png)
+
+**Export Data to Text File**
+
+Similar to exporting the baseline, save the asphyxia `.txt.` as `date_annum_asphyxia.txt` in the correct animal folder. The export parameters will also remain the same.
+
+### Exporting CPR Data
+
+Begin by selecting the start of CPR. This is easily seen on the arterial waveform as the first compression will initiate the first arterial pulse. The end of CPR is signified by the achievement of ROSC or the end of compressions. Do your best to not include the shock (see on EKG) in the export.
+
+![Picture5](https://user-images.githubusercontent.com/29443630/91607797-806d9500-e942-11ea-9404-db3dc2dd4851.png)
+
+**Export Data to Text File**
+
+Similar to exporting the baseline, save the cpr `.txt.` as `date_annum_cpr.txt` in the correct animal folder. The export parameters will also remain the same.
+
+### Exporting Post-ROSC Data
