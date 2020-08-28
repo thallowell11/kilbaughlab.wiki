@@ -6,7 +6,7 @@ This page details the processing of LabChart files to analyze hemodynamics and o
 * [MATLAB](https://www.mathworks.com/products/matlab.html)
 * [LabChart](https://www.adinstruments.com/support/software)
 * [RescueNet Code Review](https://www.zoll.com/medical-products/data-management/rescue-net-fire-ems/code-review/code-review-files)
-* [Berg Drive](https://github.com/thallowell11/kilbaughlab/wiki/Lab-Chart-Processing#the-berg-drive)
+* [Berg Drive](https://github.com/thallowell11/kilbaughlab/wiki/LabChart-Processing#the-berg-drive)
 
 
 ## The Berg Drive
@@ -23,7 +23,7 @@ You will now have access to the Berg Drive, the primary shared drive for data fi
 
 **Large Animal Experiments and Data**
 
-This is the primary storage folder for all large animal cohort data, including: MATLAB processing files, REDCap export files, Lab Chart files, raw MRI images, all document scans for each animal, and any requisite information for each animal (necropsy photos, binder scans, etc.). The folder is organized by Type of Experiment, Cohort, and finally each animal has a folder for all relevant information.
+This is the primary storage folder for all large animal cohort data, including: MATLAB processing files, REDCap export files, LabChart files, raw MRI images, all document scans for each animal, and any requisite information for each animal (necropsy photos, binder scans, etc.). The folder is organized by Type of Experiment, Cohort, and finally each animal has a folder for all relevant information.
 
 Each type of study is listed below and contains all relevant cohorts within. 
 * Angio Development
@@ -34,7 +34,7 @@ Each type of study is listed below and contains all relevant cohorts within.
 * GlycoCheck
 * Hydrocephalous
 
-Within each cohort folder is an individual folder for each animal that was a part of that cohort. Nomenclature is important for the MATLAB code, so each animal folder is labeled `annum_date` where `annum` is the 3 or 4 digit animal ear tag and date is `YYMMDD`. Following a procedure, each animal folder will contain 2 Lab Chart files: `date_annum_pre.adicht` and `date_annum_exp.adicht`. These are saved directly into the Berg drive on the day of the experiment. If the animal received CPR, the folder will also contain a Zoll file: e.g. `20200819092545.FUL` which is also saved into the folder on the day of the procedure.
+Within each cohort folder is an individual folder for each animal that was a part of that cohort. Nomenclature is important for the MATLAB code, so each animal folder is labeled `annum_date` where `annum` is the 3 or 4 digit animal ear tag and date is `YYMMDD`. Following a procedure, each animal folder will contain 2 LabChart files: `date_annum_pre.adicht` and `date_annum_exp.adicht`. These are saved directly into the Berg drive on the day of the experiment. If the animal received CPR, the folder will also contain a Zoll file: e.g. `20200819092545.FUL` which is also saved into the folder on the day of the procedure.
 
 In summary, a newly completed animal folder will appear as follows:
 
@@ -60,3 +60,4 @@ Before processing the actual animal file, it is crucial that the REDCap export f
 
 To update a REDCap Data Export File (e.g. `KilbaughPigREDcap_DATA_2020-08-26_1323.csv`) see [REDCAP Data Export](https://github.com/thallowell11/kilbaughlab/wiki/REDCap-Data-Entry#redcap-data-export).
 
+##LabChart Processing
