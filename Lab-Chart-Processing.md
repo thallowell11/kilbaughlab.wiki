@@ -1,0 +1,62 @@
+This page details the processing of LabChart files to analyze hemodynamics and other metrics recorded during piglet procedures at CHOP. 
+
+**I will be using Animal #2038 completed on 8/19/20 as an example for a full processing run on an individual animal.**
+
+### Applications and Shared Drives
+* [MATLAB](https://www.mathworks.com/products/matlab.html)
+* [LabChart](https://www.adinstruments.com/support/software)
+* [RescueNet Code Review](https://www.zoll.com/medical-products/data-management/rescue-net-fire-ems/code-review/code-review-files)
+* [Berg Drive](https://github.com/thallowell11/kilbaughlab/wiki/Lab-Chart-Processing#the-berg-drive)
+
+
+## The Berg Drive
+
+### Mapping the Berg Drive
+
+If not already mapped to your CHOP computer, open `File Explorer` and right click `This PC`. Select `Map network drive` and a dialog box will appear requesting a Folder. Enter the folder below:
+
+`\\ressmb01.research.chop.edu`
+
+You will now have access to the Berg Drive, the primary shared drive for data files and animal tracking in the Kilbaugh Lab
+
+### Orienting to the Berg Drive
+
+**Large Animal Experiments and Data**
+
+This is the primary storage folder for all large animal cohort data, including: MATLAB processing files, REDCap export files, Lab Chart files, raw MRI images, all document scans for each animal, and any requisite information for each animal (necropsy photos, binder scans, etc.). The folder is organized by Type of Experiment, Cohort, and finally each animal has a folder for all relevant information.
+
+Each type of study is listed below and contains all relevant cohorts within. 
+* Angio Development
+* Bypass
+* Carbon Monoxide
+* Cardiac Arrest
+* DoD
+* GlycoCheck
+* Hydrocephalous
+
+Within each cohort folder is an individual folder for each animal that was a part of that cohort. Nomenclature is important for the MATLAB code, so each animal folder is labeled `annum_date` where `annum` is the 3 or 4 digit animal ear tag and date is `YYMMDD`. Following a procedure, each animal folder will contain 2 Lab Chart files: `date_annum_pre.adicht` and `date_annum_exp.adicht`. These are saved directly into the Berg drive on the day of the experiment. If the animal received CPR, the folder will also contain a Zoll file: e.g. `20200819092545.FUL` which is also saved into the folder on the day of the procedure.
+
+In summary, a newly completed animal folder will appear as follows:
+
+**Folder name:** 2038_200819
+
+Files:
+* 200819_2038_pre.adicht
+* 200819_2038_exp.adicht
+* 200819_2038_scan.pdf
+* 20200819092545.FUL
+
+### Preparing Zoll File for Processing
+
+For animals that undergo CPR, the CPR metrics must be processed in RescueNet in order to import the compression data into MATLAB.
+
+Open RescueNet Code Review. Use `File > Open` and navigate to the Zoll file you are trying to process. **Note:** you cannot open the file directly from the Berg Drive. (I'm not sure why I know it's annoying).
+
+Once the .FUL file has loaded into RescueNet, simply use `File > Export` and select the `CPR Performance Summary Data, XML (.xml)` option. This will prompt you to save the file as an xml. Ensure that the file is being saved in the correct animal folder and save as `annum_date_zoll.xml`. For our example, we will save as `200819_2038_zoll.xml`.
+
+### REDCap Export
+
+Before processing the actual animal file, it is crucial that the REDCap export file (located in `Large Animal Experiments and Data > _REDCap Export File` contains your animal information. Ideally, the REDCap will be completed during the procedure
+ 
+
+`
