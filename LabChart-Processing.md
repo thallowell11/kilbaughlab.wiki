@@ -60,4 +60,9 @@ Before processing the actual animal file, it is crucial that the REDCap export f
 
 To update a REDCap Data Export File (e.g. `KilbaughPigREDcap_DATA_2020-08-26_1323.csv`) see [REDCAP Data Export](https://github.com/thallowell11/kilbaughlab/wiki/REDCap-Data-Entry#redcap-data-export).
 
-##LabChart Processing
+## LabChart Processing
+
+The first step in analyzing hemodynamics data is to export the LabChart data from specific regions of data as a text file. Begin by selecting the `_exp` file from the animal folder and opening in LabChart.
+
+![image](https://user-images.githubusercontent.com/29443630/91605251-27036700-e93e-11ea-958c-df8217a12e01.png)
+
