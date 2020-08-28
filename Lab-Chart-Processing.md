@@ -56,7 +56,7 @@ Once the .FUL file has loaded into RescueNet, simply use `File > Export` and sel
 
 ### REDCap Export
 
-Before processing the actual animal file, it is crucial that the REDCap export file (located in `Large Animal Experiments and Data > _REDCap Export File` contains your animal information. Ideally, the REDCap will be completed during the procedure
- 
+Before processing the actual animal file, it is crucial that the REDCap export file (located in `Large Animal Experiments and Data > _REDCap Export File` contains your animal information. Ideally, the REDCap will be completed during the procedure, however if more information is needed see [REDCap Data Entry](https://github.com/thallowell11/kilbaughlab/wiki/REDCap-Data-Entry) for details about completing a REDCap entry. 
 
-`
+To update a REDCap Data Export File (e.g. `KilbaughPigREDcap_DATA_2020-08-26_1323.csv`) see [REDCAP Data Export](https://github.com/thallowell11/kilbaughlab/wiki/REDCap-Data-Entry#redcap-data-export).
+
