@@ -108,7 +108,7 @@ Similar to exporting the baseline, save the cpr `.txt.` as `date_annum_cpr.txt` 
 
 ### Exporting Post-ROSC Data
 
-Begin by selecting the start of ROSC using the arterial waveform. Identify the end of ROSC by when femoral lines are removed (and pressures are no longer being recorded.
+Begin by selecting the start of ROSC using the arterial waveform. Identify the end of ROSC by when femoral lines are removed (and pressures are no longer being recorded. **Note: if animal does not achieve ROSC, no post-ROSC txt file will be exported.**
 
 ![Picture6](https://user-images.githubusercontent.com/29443630/91608549-c545fb80-e943-11ea-964f-3b206e5d657c.png)
 
