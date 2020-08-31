@@ -141,3 +141,16 @@ After the Export, the animal folder should now contain:
 
 Begin by opening MATLAB and change your folder to `> :Z > Large Animal Experiments and Data > _Processing Files`. Open `Data Processing.m`
 
+By clicking `Run`, you will initiate the function. The program will then prompt you to answer a number of questions regarding the location of your file, type of experiment, cohort, animal number, etc. These inputs will change the folder directory and identify which components of a study will be included in the analysis. **Note:** this is why naming conventions are important when saving files in the Berg Drive.
+
+![picture7](https://user-images.githubusercontent.com/29443630/91737881-b21e7000-eb7d-11ea-8483-28afbf9713e5.PNG)
+
+You do have the option of moving files to your computer and running the processing locally, but will need to ensure that the folder paths match the Berg Drive exactly.
+
+Once you have selected the animal you wish to process, `DataProcessing.m` will run on its own, outputting figures for different segments of the procedure, compiling REDCap data, creating a data structure, and adding the animal to the database. All of this should occur automatically. 
+
+### Cleaning the Hemodynamics Data
+
+Since we selected All Channels to be exported from LabChart, there are instances where specific data streams may not be included in the final analysis (e.g. if we do not have Periflux in, the values will still be exported and processed, but are not usable in the hemodynamics folder). Also, like any biomedical equipment, there can be lapses in data or drift may occur. As a result, we need to look through all the excel outputs from MATLAB (they should now populate in the animal folder) and remove any bad data.
+
+Begin by opening `annum_hemodynamics.xlsx`
