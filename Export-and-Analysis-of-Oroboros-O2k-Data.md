@@ -29,7 +29,8 @@ Save a copy of the Template in the cohort folder with the appropriate project na
         
         i. Experiment > Sample (red box below). This will vary depending on your sample type. Refer to that experiment's protocol for more details. 
 
-        For example, brain homogenate should be:
+    For example, brain homogenate should be:
+
 | | |
 |-|-|
 | Unit | mg |
