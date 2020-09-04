@@ -19,15 +19,15 @@ Save a copy of the Template in the cohort folder with the appropriate project na
 
     a. **O2k serial number to identify machine:** O2k serial number (circled in orange below) is found in the DatLab file for each experiment:
 
-        `Experiment > Sample.`
+        Experiment > Sample
 
     Compare to list of O2k machines (one tab per O2k) found in
 
-        `ACMU Lab > 07.Mito > Oroboros > Protocols > Maintenance > Oroboros Membrane Log.xlsx`
+        ACMU Lab > 07.Mito > Oroboros > Protocols > Maintenance > Oroboros Membrane Log.xlsx
 
     b. **Units**
         
-        i. Experiment > Sample (red box below). This will vary depending on your sample type. Refer to that experiment's protocol for more details. 
+        i. `Experiment > Sample` (red box below). This will vary depending on your sample type. Refer to that experiment's protocol for more details. 
 
     For example, brain homogenate should be:
 
