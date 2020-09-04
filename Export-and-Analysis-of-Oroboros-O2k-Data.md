@@ -4,9 +4,6 @@ Created by: Jonathan Starr | Date of Creation: 30 March 2020
 Reviewed by: Sarah Piel, Joanna Janowska, Jonathan Starr | Date of Revision: 08 April 2020
 Principal Investigator: Todd Kilbaugh MD | Date of Implementation: 08 April 2020
 
-
-
-
 ## How to Analyze and Export Respiration or ROS Data
 
 1. Open the appropriate Google Drive file for storing Resp or ROS data
