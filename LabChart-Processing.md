@@ -17,6 +17,8 @@ If not already mapped to your CHOP computer, open `File Explorer` and right clic
 
 `\\ressmb01.research.chop.edu`
 
+Click `Browse` then the drop down. `Berg_Lab` will be the first option. Click this and click `Ok`.
+
 You will now have access to the Berg Drive, the primary shared drive for data files and animal tracking in the Kilbaugh Lab
 
 ### Orienting to the Berg Drive
